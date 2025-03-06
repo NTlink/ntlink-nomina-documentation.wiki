@@ -40,7 +40,7 @@ Aquí se carga el **certificado digital** necesario para firmar electrónicament
 - Se debe seleccionar el archivo del **certificado** (.cer) y la **llave privada** (.key).
 - **Importante**: Utilizar el **certificado de sello digital (CSD)**, ya que la **FIEL** no es válida para la facturación.
 
-![csd](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/csd.gif)
+![datos_empresa](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/csd.gif)
 
 
 ---
@@ -59,7 +59,7 @@ El portal ofrece la opción de subir el logotipo corporativo de la empresa.
 
 
 
-### 🔍 **Lugar de Expedición/Sucursales**
+### 🔍 **Lugar de Expedición/Centros de trabajo**
 
 Para emitir facturas, es necesario configurar el **Lugar de expedición**:
 
