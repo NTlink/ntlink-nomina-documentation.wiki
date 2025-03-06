@@ -19,7 +19,8 @@ Para registrar una empresa se puede hacer desde el menú EMPRESAS, y dar clic en
   - RFC.
   - Email.
 
-![datos_empresa](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/Empresa_datos.gif)
+
+![datos_empresa](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/empresa_datosg.gif)
 
 
 ---
@@ -28,7 +29,7 @@ Para registrar una empresa se puede hacer desde el menú EMPRESAS, y dar clic en
 
 Se puede agregar la información del **domicilio fiscal** de la empresa, El campo Código Postal, es el campo obligatorio en esta sección.
 
-![direccion_empresa](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/empresa_direccion.gif)
+![direccion_empresa](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/empresa_direccionnom.gif)
 
 
 
