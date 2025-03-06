@@ -66,16 +66,9 @@ Para emitir facturas, es necesario configurar el **Lugar de expedición**:
 - Se debe crear una **Sucursal** que servirá como punto de expedición.
 - Registrar los **datos obligatorios**, como el código postal, para validar la ubicación fiscal.
 
-![sucursales](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/sucursales.gif)
 
-
----
-
-### ℹ️  **Guarda tus Conceptos**
-
-El portal NTLink permite guardar el historico de concpetos para poder crear catalogos de productos/servicios. Una vez guardados los conceptos, estos se pueden agregar en las facturas en el momento de realizar alguna. 
-
-
-![conceptos](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/concepto.gif)
+![centros](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/centro.gif)
 
 ---
+
+
