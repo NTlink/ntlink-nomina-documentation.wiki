@@ -56,28 +56,28 @@ Dentro de esta sección se deberán agregar los campos:
 ![Percepciones](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/percepciones.gif)
 
 
-**Horas Extra**
+#### **Horas Extra**
 
 Sección especial para capturar el pago de horas extraordinarias. Para usar esta opción sera necesario agregar previamente una percepcion correspondiente a horas extra 
 
 ![horasextra](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/horasextra.gif)
 
 
-**Separación Indemnización**
+#### **Separación Indemnización**
 
 En caso de necesitarlo permite ingresar percepciones correspondientes a separaciones o indemnizaciones.
 
 ![horasextra](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/separacion.gif)
 
 
-**Jubilación, Pensiones, Retiro**
+#### **Jubilación, Pensiones, Retiro**
 
    En caso de necesitarlo se puede capturar percepciones relacionadas con jubilación, pensiones o haberes de retiro.
 
 ![horasextra](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/retiro.gif)
 
 
-**Deducciones**
+#### **Deducciones**
 
 Ingreso de deducciones que se aplican al recibo (por ejemplo, impuestos, aportaciones, etc.). Se deben agregar:
 
@@ -89,7 +89,7 @@ Ingreso de deducciones que se aplican al recibo (por ejemplo, impuestos, aportac
 ![Percepciones](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/percepcion.gif)
 
 
-Otros Pagos
+#### Otros Pagos
 
 Permite registrar conceptos adicionales como reintegros, subsidios, viáticos, etc. Los campos a agregar son:
 
@@ -99,7 +99,7 @@ Permite registrar conceptos adicionales como reintegros, subsidios, viáticos, e
 * Importe
 * Subsidio Causado
 
-Compensación Saldo a Favor
+#### Compensación Saldo a Favor
 
 Sección para agregar pagos que compensen saldos a favor en el recibo.
 
@@ -107,7 +107,7 @@ Sección para agregar pagos que compensen saldos a favor en el recibo.
 ![OtrosPagos](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/otrospagos.gif)
 
 
-Incapacidades
+#### Incapacidades
 
 Registro de información relativa a incapacidades que puedan afectar el recibo. Se deben agregar los datos:
 
