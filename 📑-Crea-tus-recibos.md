@@ -126,7 +126,7 @@ Con esta opción puedes guardar el pre llenado de tus recibos de nómina. Unicam
 
 ![plantilla](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/guardaplantilla.gif)
 
-Para usar el pre llenado, solo entra a NOMINA y selecciona la opcion "ACTIVAR PLANTILLA" y !Listo! tendrás el pre llenado automático de tu recibo.
+Para usar el pre llenado, solo entra a NOMINA y selecciona tu emisor, tu empleado y el lugar de expedición,  posteriormente marca la opción "ACTIVAR PLANTILLA" y !Listo! tendrás el pre llenado automático de tu recibo.
 
 ![plantilla](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/usaplantilla.gif)
 
