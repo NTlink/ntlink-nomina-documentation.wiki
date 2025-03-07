@@ -119,6 +119,18 @@ Registro de información relativa a incapacidades que puedan afectar el recibo. 
 
 
 ---
+## 📝 **Plantilla Nómina**
+
+Con esta opción puedes guardar el pre llenado de tus recibos de nómina. Unicamente tienes que realizar el llenado, dar clic en el botón  PLANTILLA y este será el llenado que se quedará guardado para el pre llenado
+
+
+![plantilla](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/guardaplantilla.gif)
+
+Para usar el pre llenado, solo entra a NOMINA y selecciona la opcion "ACTIVAR PLANTILLA" y !Listo! tendrás el pre llenado automático de tu recibo.
+
+![plantilla](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/usaplantilla.gif)
+
+---
 
 ## 📝 **XML y PDF**
 
