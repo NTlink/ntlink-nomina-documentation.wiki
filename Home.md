@@ -51,13 +51,13 @@ Para acceder al portal de nómina y comenzar a generar sus recibos:
 
 + Presione el botón "Acceder".
 
-Una vez dentro, podrá gestionar sus facturas y realizar el timbrado de CFDI.
+Una vez dentro, podrá gestionar sus recibos de nómina y realizar el timbrado.
 
 ![Logo Documentacion NTLINK](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/lognomi.gif)
 
 
 
-💡 Si olvidó su contraseña, utilice la opción _"Recuperar Contraseña"_ en la página de inicio. Introduzca su correo de usuario y el RFC de la cuenta e inmediatamente recibirá una contraseña de acceso al portal NTLink
+💡 Si olvidó su contraseña, utilice la opción _"Recuperar Contraseña"_ en la página de inicio. Introduzca su correo de usuario y el RFC de la cuenta e inmediatamente recibirá una contraseña de acceso al portal Nómina NTLink
 
 ![Logo Documentacion NTLINK](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/recuperapass.gif)
 
@@ -65,11 +65,11 @@ Una vez dentro, podrá gestionar sus facturas y realizar el timbrado de CFDI.
 
 
 
-## 3️⃣ Conoce el portal NTLink
+## 3️⃣ Conoce el portal  Nómina NTLink
 
 Al ingresar, el usuario se encuentra con una pantalla de bienvenida que muestra la imagen de portada del portal y, a la izquierda, un menú principal. 
 
-Este menú facilita la navegación a las diferentes áreas funcionales del sistema, tales como Empresas, Facturación, Empleados, Reporte CFDI, Usuarios, ,Quejas y Soporte, entre otros. La interfaz está diseñada para ser intuitiva y accesible, permitiendo realizar las operaciones de facturación de manera ágil y segura.
+Este menú facilita la navegación a las diferentes áreas funcionales del sistema, tales como Empresas, Nómina, Empleados, Reportes, Usuarios, ,Quejas y Soporte, entre otros. La interfaz está diseñada para ser intuitiva y accesible, permitiendo realizar las operaciones de emisión de nómina de manera ágil y segura.
 
 
 ![Portal Nomina](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/portalnom.gif)
