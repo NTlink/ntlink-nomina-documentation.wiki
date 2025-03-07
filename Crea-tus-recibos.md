@@ -56,85 +56,76 @@ Dentro de esta sección se deberán agregar los campos:
 ![Percepciones](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/percepciones.gif)
 
 
-Horas Extra
+**Horas Extra**
 
 Sección especial para capturar el pago de horas extraordinarias. Para usar esta opción sera necesario agregar previamente una percepcion correspondiente a horas extra 
 
 ![horasextra](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/horasextra.gif)
 
 
-Separación Indemnización
+**Separación Indemnización**
 
-    En caso de necesitarlo permite ingresar percepciones correspondientes a separaciones o indemnizaciones.
+En caso de necesitarlo permite ingresar percepciones correspondientes a separaciones o indemnizaciones.
 
 ![horasextra](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/separacion.gif)
 
-5.2.3 Jubilación, Pensiones, Retiro
+
+**Jubilación, Pensiones, Retiro**
 
    En caso de necesitarlo se puede capturar percepciones relacionadas con jubilación, pensiones o haberes de retiro.
 
 ![horasextra](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/retiro.gif)
 
 
-5.3 Deducciones
+**Deducciones**
 
-    Descripción:
-    Ingreso de deducciones que se aplican al recibo (por ejemplo, impuestos, aportaciones, etc.).
+Ingreso de deducciones que se aplican al recibo (por ejemplo, impuestos, aportaciones, etc.). Se deben agregar:
 
-5.4 Otros Pagos
+* Tipo de deducción
+* Clave
+* Concepto
+* Importe
 
-    Descripción:
-    Permite registrar conceptos adicionales como reintegros, subsidios, viáticos, etc.
-
-5.4.1 Compensación Saldo a Favor
-
-    Descripción:
-    Sección para agregar pagos que compensen saldos a favor en el recibo.
-
-5.5 Incapacidades
-
-    Descripción:
-    Registro de información relativa a incapacidades que puedan afectar el recibo.
+![Percepciones](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/percepcion.gif)
 
 
+Otros Pagos
+
+Permite registrar conceptos adicionales como reintegros, subsidios, viáticos, etc. Los campos a agregar son:
+
+* Tipo de otro pago
+* Clave
+* Concepto
+* Importe
+* Subsidio Causado
+
+Compensación Saldo a Favor
+
+Sección para agregar pagos que compensen saldos a favor en el recibo.
 
 
+![OtrosPagos](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/otrospagos.gif)
 
 
+Incapacidades
 
+Registro de información relativa a incapacidades que puedan afectar el recibo. Se deben agregar los datos:
 
+* TipoIncapacidad
+* DiasIncapacidad
+* Importe
+
+![Incapacidad](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/incapacidades.gif)
 
 
 ---
 
 ## 📝 **XML y PDF**
 
-Una vez el llenado del comprobante este terminado y el CFDI cumpla con las validaciones correspondientes, se procederá a timbrar el comprobante.
-Al terminar el proceso de certificación el portal entrega el archivo XML correspondiente y representación impresa (PDF) para su consulta, al mismo tiempo, estos se envían vía correo electrónico al email configurado en el receptor del comprobante (Cliente) 
+Una vez el llenado del comprobante este terminado y el recibo cumpla con las validaciones correspondientes, se procederá a timbrar el comprobante.
+Al terminar el proceso de certificación el portal entrega el archivo XML correspondiente y representación impresa (PDF) para su consulta, al mismo tiempo, estos se envían vía correo electrónico al email configurado en el receptor del comprobante (Empleado) 
 
-
-![timbrado](https://github.com/NTlink/ntlink-portal-documentation/blob/master/images/timbrado.gif
-
-
+![xml](https://github.com/NTlink/ntlink-nomina-documentation/blob/master/images/xmlpdf.gif)
 
 
 
-5.6 Generación, Vista Previa o Errores
-
-    Descripción:
-    Finalización del proceso de generación del recibo.
-
-5.6.1 Vista Previa
-
-    Descripción:
-    Permite previsualizar el recibo en formato PDF antes de su emisión final.
-
-5.6.2 Error
-
-    Descripción:
-    Muestra mensajes de error en caso de inconsistencias o datos faltantes durante la generación.
-
-5.6.3 Generación Exitosa
-
-    Descripción:
-    Confirmación y mensaje de éxito al generar el recibo de nómina correctamente.
